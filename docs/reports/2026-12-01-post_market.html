@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f4ed">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="每日观察">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://qiuwenhuihermes.github.io/hermes-daily-report/" crossorigin>
+<link rel="preload" href="../fonts/kami-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hermes 每日观察">
+<meta property="og:url" content="https://qiuwenhuihermes.github.io/hermes-daily-report/reports/2026-12-01-post_market.html">
+<meta property="og:title" content="市场：">
+<meta property="og:description" content="S&amp;P 7,344.73（+0.65%）| Nasdaq 24,479.21（+1.45%）| VIX 22.0（−7.6%）">
+<meta property="og:image" content="https://qiuwenhuihermes.github.io/hermes-daily-report/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="市场：">
+<meta name="twitter:description" content="S&amp;P 7,344.73（+0.65%）| Nasdaq 24,479.21（+1.45%）| VIX 22.0（−7.6%）">
+<meta name="twitter:image" content="https://qiuwenhuihermes.github.io/hermes-daily-report/assets/og.png">
+<title>📈 市场：</title>
+<meta name="description" content="S&amp;P 7,344.73（+0.65%）| Nasdaq 24,479.21（+1.45%）| VIX 22.0（−7.6%）">
+<style>
+@font-face{font-family:"TsangerJinKai02";src:url("../fonts/kami-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TsangerJinKai02";src:url("../fonts/kami-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+:root{--parchment:#f5f4ed;--ivory:#fbfaf6;--sand:#e2dfd1;--near-black:#141413;--dark-warm:#3d3d3a;--olive:#504e49;--stone:#6b6a64;--brand:#1B365D;--brand-ink-light:#2D5A8A;--border:#e4e1d4;--border-soft:#e8e6dc;--tag-bg:#E4ECF5;
+--shadow:0 1px 2px rgba(27,54,93,.045),0 10px 24px -14px rgba(27,54,93,.13);
+--serif:"TsangerJinKai02","Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong",Georgia,serif;--sans:var(--serif)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--parchment);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--parchment);color:var(--near-black);font-family:var(--serif);font-size:15px;line-height:1.6;letter-spacing:.15px;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+strong{font-weight:500;color:var(--near-black)}
+a{color:var(--brand-ink-light);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:72px 48px 88px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--brand);letter-spacing:.25em;font-weight:500;text-transform:uppercase;margin-bottom:14px}
+.eyebrow::before{content:"";width:12px;height:2px;border-radius:1px;background:var(--brand);flex-shrink:0}
+.foot-note{margin-top:64px;padding-top:14px;border-top:1px dotted var(--border);font-size:13px;color:var(--stone);text-align:center;line-height:1.9;overflow-wrap:anywhere;text-wrap:balance}
+/* 表格：横向溢出仅作兜底；滚动阴影只在真溢出时可见（Roman Komarov 技法） */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:4px;
+  background:linear-gradient(to right,var(--parchment) 40%,rgba(245,244,237,0)),
+    linear-gradient(to left,var(--parchment) 40%,rgba(245,244,237,0)) 100% 0,
+    radial-gradient(farthest-side at 0% 50%,rgba(27,54,93,.16),rgba(27,54,93,0)),
+    radial-gradient(farthest-side at 100% 50%,rgba(27,54,93,.16),rgba(27,54,93,0)) 100% 0;
+  background-repeat:no-repeat;background-size:32px 100%,32px 100%,14px 100%,14px 100%;
+  background-attachment:local,local,scroll,scroll}
+.tbl-wrap::-webkit-scrollbar{height:4px}
+.tbl-wrap::-webkit-scrollbar-thumb{background:var(--sand);border-radius:2px}
+.tbl-hint{font-size:12.5px;color:var(--stone);text-align:center;margin:-6px 0 16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.wrap{max-width:860px}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--parchment);padding:12px 0 13px;margin-bottom:24px;border-bottom:.5px solid var(--border)}
+.back{font-size:14px;color:var(--brand-ink-light);white-space:nowrap;padding:11px 2px}
+.back:focus-visible,a:focus-visible{outline:2px solid var(--brand-ink-light);outline-offset:2px;border-radius:2px}
+.meta{font-size:13px;color:var(--stone);font-variant-numeric:tabular-nums;white-space:nowrap}
+h1{font-size:28px;font-weight:500;line-height:1.3;margin-bottom:26px;text-wrap:balance}
+.rpt-body{font-size:15px;line-height:1.75;letter-spacing:.15px;color:var(--near-black);overflow-wrap:anywhere}
+.rpt-body p{margin:0 0 13px}
+.rpt-body .li{padding-left:18px;position:relative}
+.mv{width:21px;height:21px;border-radius:50%;object-fit:cover;vertical-align:-4.5px;margin-right:7px;border:1px solid var(--border);background:var(--ivory)}
+.mvb{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--tag-bg);color:var(--brand);font-size:11.5px;line-height:1;vertical-align:-4.5px;margin-right:7px;border:1px solid var(--border)}
+.rpt-body h3,.rpt-body h4{margin:26px 0 10px;font-weight:500;color:var(--near-black)}
+.rpt-body h3{font-size:20px}
+.rpt-body h4{font-size:16.5px;color:var(--dark-warm)}
+.rpt-body hr{border:none;border-top:.5px solid var(--border);margin:24px 0}
+.rpt-body .lead{font-size:16px;font-weight:500;color:var(--near-black)}
+.kami-tb{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;font-variant-numeric:tabular-nums}
+.kami-tb th{text-align:left;font-weight:500;color:var(--near-black);padding:9px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+.kami-tb td{padding:9px 10px;border-bottom:.5px solid var(--border-soft);vertical-align:top;color:var(--near-black);overflow-wrap:break-word}
+.kami-tb .num{text-align:right}
+.kami-tb.striped tbody tr:nth-child(even) td{background:rgba(61,59,53,.045)}
+.pn{display:flex;justify-content:space-between;gap:14px;align-items:stretch;margin:44px 0 8px;padding-top:18px;border-top:.5px solid var(--border);font-size:13.5px}
+.pn a{flex:1;background:var(--ivory);border:1px solid var(--border);border-radius:6px;padding:14px 16px;box-shadow:var(--shadow);transition:border-color .18s,transform .18s;font-size:15px;color:var(--brand);display:block}
+.pn a:hover{border-color:#cfcaba;transform:translateY(-1px)}
+.pn .pn-b{text-align:right}
+.pn .pn-lab{display:block;font-size:11.5px;color:var(--stone);letter-spacing:.06em;margin-bottom:5px}
+.pn .pn-x{flex:1;padding:14px 16px;border:1px dashed var(--border);border-radius:6px;display:block}
+.pn .pn-b.pn-x{text-align:right}
+.pn .pn-none{display:block;font-size:14px;color:#a9a498}
+.totop{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;background:var(--ivory);border:1px solid var(--border);color:var(--brand);font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:20}
+.totop.on{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-2px)}
+@media(max-width:640px){
+.wrap{padding:calc(22px + env(safe-area-inset-top)) 18px calc(52px + env(safe-area-inset-bottom))}
+h1{font-size:23px;margin-bottom:22px}
+.rpt-body{font-size:16px;line-height:1.85}
+.rpt-body h3{font-size:19px}
+.rpt-body h4{font-size:17px}
+.kami-tb{font-size:13px}
+.pn{flex-direction:column;gap:10px}
+.pn .pn-b{text-align:left}
+.top{padding:10px 0 12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="back" href="../index.html">← 返回首页</a><span class="meta">12月1日 08:08</span></div>
+<h1>📈 市场：</h1>
+<div class="rpt-body">
+<p>📊 美股盘后评估 | 2026-12-01（美东 11/30 周一收盘）</p>
+
+<p><strong>市场：</strong> S&amp;P 7,344.73（+0.65%）| Nasdaq 24,479.21（+1.45%）| VIX 22.0（−7.6%）</p>
+<p>11 月收官：标普 −3.1%、纳指 −3.8%，三周来首个两连阳，10Y 4.94%。AI 大盘股领涨（GOOGL +7.35%、Micron 涨近 6%、Broadcom 走强），但标普成分跌多涨少，消费必需 −1.58%。亚洲同步：KOSPI +6.2%（SK 海力士 +11%）、台股 +4.6%、恒科 +0.9%。</p>
+
+<p>🌡️ 价格温度计</p>
+<div class="tbl-wrap"><table class="kami-tb striped"><thead><tr><th class="">代码</th><th class="">公司</th><th class="num">价格</th><th class="num">涨跌</th><th class="num">温度</th><th class="">区间</th></tr></thead><tbody>
+<tr><td class="">BYDDY</td><td class="">比亚迪</td><td class="num">7.47</td><td class="num">−0.9%</td><td class="num">3%</td><td class="">黄金</td></tr>
+<tr><td class="">LCID</td><td class="">Lucid</td><td class="num">2.75</td><td class="num">+5.8%</td><td class="num">3%</td><td class="">黄金</td></tr>
+<tr><td class="">1211.HK</td><td class="">比亚迪</td><td class="num">59.6</td><td class="num">+1.0%</td><td class="num">5%</td><td class="">黄金</td></tr>
+<tr><td class="">0700.HK</td><td class="">腾讯</td><td class="num">359.2</td><td class="num">+2.1%</td><td class="num">9%</td><td class="">黄金</td></tr>
+<tr><td class="">9988.HK</td><td class="">阿里</td><td class="num">89.0</td><td class="num">+0.8%</td><td class="num">10%</td><td class="">黄金</td></tr>
+<tr><td class="">RIVN</td><td class="">Rivian</td><td class="num">12.24</td><td class="num">+0.5%</td><td class="num">16%</td><td class="">黄金</td></tr>
+<tr><td class="">GOOGL</td><td class="">谷歌</td><td class="num">295.16</td><td class="num">+7.4%</td><td class="num">22%</td><td class="">低估 ↑</td></tr>
+<tr><td class="">NVDA</td><td class="">英伟达</td><td class="num">152.55</td><td class="num">+1.4%</td><td class="num">24%</td><td class="">低估</td></tr>
+<tr><td class="">TSM</td><td class="">台积电</td><td class="num">365.37</td><td class="num">+3.4%</td><td class="num">43%</td><td class="">合理</td></tr>
+<tr><td class="">TSLA</td><td class="">特斯拉</td><td class="num">413.73</td><td class="num">+3.4%</td><td class="num">58%</td><td class="">合理</td></tr>
+<tr><td class="">PLTR</td><td class="">Palantir</td><td class="num">168.39</td><td class="num">−2.2%</td><td class="num">58%</td><td class="">合理</td></tr>
+<tr><td class="">MSFT</td><td class="">微软</td><td class="num">487.2</td><td class="num">−1.2%</td><td class="num">66%</td><td class="">偏贵</td></tr>
+<tr><td class="">AMZN</td><td class="">亚马逊</td><td class="num">258.74</td><td class="num">+1.8%</td><td class="num">69%</td><td class="">偏贵</td></tr>
+<tr><td class="">AAPL</td><td class="">苹果</td><td class="num">354.0</td><td class="num">−1.3%</td><td class="num">94%</td><td class="">超买</td></tr>
+</tbody></table></div>
+
+<p>GOOGL 一天从黄金区（8%）跳到低估区（22%）：11/25 刚创 52 周低 262.73，成交 6,880 万股是 3 月均值的 2.1 倍。</p>
+
+<p>⭐ 本周建议定投</p>
+
+<p><strong>⭐⭐⭐ NVDA 加重仓（分两笔）</strong> 152.55 | 温度 24% | 距高点 −37% | 瓶颈分 68.8</p>
+<p class="li">- 巴菲特：听证会是噪音不是生意——Blackwell + CUDA 的护城河没变，价格比高点低 37%，这是好公司遇上坏消息，不是坏公司。</p>
+<p class="li">- 芒格：反向想，坏消息（12/1 闭门约谈、12/3 公开听证）已计入大半；如果 GPU 需求真消失了，SK 海力士凭什么涨 11%？</p>
+<p class="li">- 塔勒布：两场听证是二元尾部事件——定投拆两半，听证前只出一半，12/3 后补另一半。桶留给恐惧日，不给反弹日。</p>
+
+<p><strong>⭐⭐ GOOGL 加仓</strong> 295.16 | 温度 22% | P/E 15.4 | 距高点 −28% | 瓶颈分 69.6（+1.9）</p>
+<p class="li">- 巴菲特：一天涨 7% 不改变生意价值，只减少你拿到的余量。P/E 15 买搜索现金牛 + 自有 TPU 仍便宜，加仓可以，重仓等下一次打折。</p>
+<p class="li">- 芒格：成交翻倍的反弹是轮动不是基本面——马斯克一句「Google 想租更多算力」不是财报。但 neocloud 借债扩张的窟窿在收紧，恰好是自有现金流厂商的护城河在加宽。</p>
+<p class="li">- 马克斯：11/25 的 262 是钟摆恐惧端，今天 295 在往中点走；加仓不追，下一份财报是验证点。</p>
+
+<p><strong>⭐⭐ 9988.HK / 0700.HK 加仓</strong> 黄金区未变（10% / 9%）</p>
+<p class="li">- 巴菲特：阿里云 +64% 外部增长、蚂蚁稳定币牌照，生意在变好、价格没动——市场先生在发呆。</p>
+<p class="li">- 达里奥：韩国稳定基金、台股 +4.6% 说明亚洲政策托底，中国周期与美国继续错位，港股流动性顺风。机制确定，时点不确定。</p>
+<p class="li">- 马克斯：恒科 +0.9% 跟涨不追涨，黄金区里的「不涨」就是余量。</p>
+
+<p><strong>⭐ 正常定投</strong> TSM（365.37，+3.4%，温度 43%，瓶颈分 74.1 居首）、TSLA（413.73，+3.4%，温度 58%，SpaceX 合作传闻推动）——各按基准额度，不加码。</p>
+
+<p>⚡ 暂缓/跳过</p>
+<div class="tbl-wrap"><table class="kami-tb striped"><thead><tr><th class="">股票</th><th class="num">现价</th><th class="num">温度</th><th class="">原因</th></tr></thead><tbody>
+<tr><td class="">AAPL</td><td class="num">354.0</td><td class="num">94%</td><td class="">超买区，距高点仅 −1.9%</td></tr>
+<tr><td class="">AMZN</td><td class="num">258.74</td><td class="num">69%</td><td class="">偏贵区，无新催化剂</td></tr>
+<tr><td class="">MSFT</td><td class="num">487.2</td><td class="num">66%</td><td class="">偏贵区，反弹日反而跌 1.2%</td></tr>
+<tr><td class="">PLTR</td><td class="num">168.39</td><td class="num">58%</td><td class="">瓶颈分 52.9，估值与卡位不匹配</td></tr>
+<tr><td class="">1211.HK / BYDDY</td><td class="num">59.6 / 7.47</td><td class="num">5% / 3%</td><td class="">黄金区但无新催化剂，价格战与销量未见底</td></tr>
+<tr><td class="">RIVN / LCID</td><td class="num">12.24 / 2.75</td><td class="num">16% / 3%</td><td class="">持续亏损，便宜不是理由</td></tr>
+</tbody></table></div>
+
+<p>💰 本周组合（按本周 1 万额度折算）</p>
+<div class="tbl-wrap"><table class="kami-tb striped"><thead><tr><th class="">股票</th><th class="">评级</th><th class="num">仓位</th><th class="num">金额</th></tr></thead><tbody>
+<tr><td class="">NVDA</td><td class="">⭐⭐⭐</td><td class="num">35%</td><td class="num">3,500（听证前 1,750，12/3 后 1,750）</td></tr>
+<tr><td class="">9988.HK</td><td class="">⭐⭐</td><td class="num">20%</td><td class="num">2,000</td></tr>
+<tr><td class="">GOOGL</td><td class="">⭐⭐</td><td class="num">20%</td><td class="num">2,000</td></tr>
+<tr><td class="">0700.HK</td><td class="">⭐⭐</td><td class="num">15%</td><td class="num">1,500</td></tr>
+<tr><td class="">TSM</td><td class="">⭐</td><td class="num">5%</td><td class="num">500</td></tr>
+<tr><td class="">TSLA</td><td class="">⭐</td><td class="num">5%</td><td class="num">500</td></tr>
+</tbody></table></div>
+
+<p>🔗 瓶颈评分速览（12/1 更新）</p>
+<div class="tbl-wrap"><table class="kami-tb striped"><thead><tr><th class="">代码</th><th class="num">评分</th><th class="">梯队</th><th class="">一句话卡位</th><th class="">较上次</th></tr></thead><tbody>
+<tr><td class="">TSM 🔴</td><td class="num">74.1</td><td class="">高优先</td><td class="">先进制程 + CoWoS 唯一代工，存储链反弹验证需求</td><td class="">−0.6（听证/301）</td></tr>
+<tr><td class="">GOOGL 🔴</td><td class="num">69.6</td><td class="">值得跟踪</td><td class="">自有 TPU + 租 GPU 双轨，算力需求超自有管线</td><td class="">+1.9，升至第二</td></tr>
+<tr><td class="">NVDA 🔴</td><td class="num">68.8</td><td class="">值得跟踪</td><td class="">CUDA 生态 + Blackwell 架构耦合，出口管制是最大扣分项</td><td class="">持平（11/25）</td></tr>
+<tr><td class="">9988.HK</td><td class="num">56.0</td><td class="">值得跟踪</td><td class="">云 +64%、稳定币牌照，卡位在应用层</td><td class="">持平（11/27）</td></tr>
+<tr><td class="">PLTR</td><td class="num">52.9</td><td class="">早期线索</td><td class="">政府合同粘性，无物理卡点，估值扣分</td><td class="">持平（11/30）</td></tr>
+</tbody></table></div>
+
+<p>📋 大师提醒</p>
+<p class="li">- 巴菲特：标普两连阳就有人喊反转，一个月前叫嚣崩盘的也是这批人——市场先生的报价单不是你的指令单，我只看生意和价格。</p>
+<p class="li">- 芒格：LCID +5.8% 到 2.75 美元、距高点 −81%——「黄金区」标签救不了持续亏损的公司，葡萄干拌屎还是屎。</p>
+<p class="li">- 达里奥：10Y 4.94% 高位与风险偏好回暖并存，周期晚期的典型组合；亚洲政策托底说明中美周期继续错位。</p>
+<p class="li">- 马克斯：VIX 一天 −7.6% 到 22，钟摆从恐惧往中点摆，但 11 月三大指数仍跌 3-4%、标普跌的股票比涨的多——这是反弹不是反转，偏进攻不追高。</p>
+<p class="li">- 塔勒布：GOOGL +7% 成交翻倍——追反弹的人以为在上车，实际是在接盘；11/25 的 262 才是该用桶的那天。</p>
+<p class="li">- 卡帕西：存储链集体反弹（SK 海力士 +11%、Micron 涨近 6%）说明 AI 算力需求没消失，只是从讲故事回到硬件约束——HBM/先进制程仍是瓶颈，TSM 瓶颈分居首的原因。</p>
+<p class="li">- 安德森：出口管制听证 = Baptists（国家安全）+ Bootleggers（借管制削弱对手）的标准组合；NVIDIA 和 TSM 在建产能，国会只在开听证会。</p>
+<p class="li">- 纳瓦尔：Google 想租更多 SpaceX 算力（现合同每月 9.2 亿美元）——需求超过自有管线，这是资本杠杆的复利；P/E 15 仍偏「买」。</p>
+<p class="li">- CZ：BTC 59,495（−0.7%），股市 +1.45% 币市没跟——这轮是机构轮动不是流动性泛滥；韩国 10.76 万亿韩元稳定基金先于市场到位。有用、有价值、有流动性：币市今天只占前两个。4。</p>
+
+<p>⚠️ 免责声明：以上为基于公开数据的框架推演，非投资建议；定投决策与风险自担。</p>
+</div>
+<nav class="pn" aria-label="报告导航"><span class="pn-x pn-a"><span class="pn-lab">← 较新</span><span class="pn-none">已是最新</span></span> <a class="pn-b" href="2026-12-01-pre_market.html"><span class="pn-lab">较早 →</span>12月1日 盘前</a></nav>
+<footer class="foot-note">非投资建议 · 金额已脱敏 · Hermes Agent 自动部署 · kami design · <a href="../credits.html" style="color:var(--brand-ink-light)">图像素材授权</a></footer>
+</div>
+<a class="totop" href="#" aria-label="回到顶部">↑</a>
+<script>
+(function(){var t=document.querySelector('.totop');
+window.addEventListener('scroll',function(){if(window.scrollY>600){t.classList.add('on')}else{t.classList.remove('on')}},{passive:true});
+// 宽表提示：运行时按真实溢出量决定（构建期预估不准）
+function mark(){[].slice.call(document.querySelectorAll('.tbl-wrap')).forEach(function(w){
+  var over=(w.scrollWidth-w.clientWidth)>2, nx=w.nextElementSibling, has=nx&&nx.className==='tbl-hint';
+  if(over&&!has){var p=document.createElement('p');p.className='tbl-hint';p.textContent='← 左右滑动查看完整表格 →';w.parentNode.insertBefore(p,w.nextSibling);}
+  else if(!over&&has){nx.remove();}});}
+mark();window.addEventListener('resize',mark,{passive:true});window.addEventListener('orientationchange',mark,{passive:true});
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(mark);}})();
+</script>
+</body>
+</html>
